@@ -7,13 +7,22 @@
     },
     {
         "id": 2,
+        "title": "The Dark Knight",
+        "genre": "Acțiune",
+        "year": 2008
+    },
+    {
+        "id": 2,
         "title": "Inception",
+        "genre": "Acțiune",
         "genre": "Acțiune",
         "year": 2010
     },
     {
         "id": 3,
+        "id": 3,
         "title": "The Matrix",
+        "genre": "Acțiune",
         "genre": "Acțiune",
         "year": 1999
     },
@@ -157,804 +166,853 @@
     },
     {
         "id": 27,
+        "title": "Gladiator II",
+        "genre": "Acțiune",
+        "year": 2024
+    },
+    {
+        "id": 28,
+        "title": "Top Gun: Maverick",
+        "genre": "Acțiune",
+        "year": 2022
+    },
+    {
+        "id": 29,
+        "title": "Dune: Part Two",
+        "genre": "Aventură",
+        "year": 2024
+    },
+    {
+        "id": 30,
         "title": "Interstellar",
         "genre": "Science-Fiction",
         "year": 2014
     },
     {
-        "id": 28,
+        "id": 31,
         "title": "Avatar",
         "genre": "Science-Fiction",
         "year": 2009
     },
     {
-        "id": 29,
+        "id": 32,
         "title": "Blade Runner 2049",
         "genre": "Science-Fiction",
         "year": 2017
     },
     {
-        "id": 30,
+        "id": 33,
         "title": "Dune",
         "genre": "Science-Fiction",
         "year": 2021
     },
     {
-        "id": 31,
+        "id": 34,
         "title": "Alien",
         "genre": "Science-Fiction",
         "year": 1979
     },
     {
-        "id": 32,
+        "id": 35,
         "title": "Aliens",
         "genre": "Science-Fiction",
         "year": 1986
     },
     {
-        "id": 33,
+        "id": 36,
         "title": "The Terminator",
         "genre": "Science-Fiction",
         "year": 1984
     },
     {
-        "id": 34,
+        "id": 37,
         "title": "Arrival",
         "genre": "Science-Fiction",
         "year": 2016
     },
     {
-        "id": 35,
+        "id": 38,
         "title": "The Martian",
         "genre": "Science-Fiction",
         "year": 2015
     },
     {
-        "id": 36,
+        "id": 39,
         "title": "Ex Machina",
         "genre": "Science-Fiction",
         "year": 2014
     },
     {
-        "id": 37,
+        "id": 40,
         "title": "Star Wars: Episode IV - A New Hope",
         "genre": "Science-Fiction",
         "year": 1977
     },
     {
-        "id": 38,
+        "id": 41,
         "title": "Star Wars: Episode V - The Empire Strikes Back",
         "genre": "Science-Fiction",
         "year": 1980
     },
     {
-        "id": 39,
+        "id": 42,
         "title": "Gravity",
         "genre": "Science-Fiction",
         "year": 2013
     },
     {
-        "id": 40,
+        "id": 43,
         "title": "Harry Potter and the Sorcerer's Stone",
         "genre": "Fantasy",
         "year": 2001
     },
     {
-        "id": 41,
+        "id": 44,
         "title": "Harry Potter and the Deathly Hallows: Part 2",
         "genre": "Fantasy",
         "year": 2011
     },
     {
-        "id": 42,
+        "id": 45,
         "title": "Pan's Labyrinth",
         "genre": "Fantasy",
         "year": 2006
     },
     {
-        "id": 43,
+        "id": 46,
         "title": "The Hobbit: An Unexpected Journey",
         "genre": "Fantasy",
         "year": 2012
     },
     {
-        "id": 44,
+        "id": 47,
         "title": "Avatar: The Way of Water",
         "genre": "Science-Fiction",
         "year": 2022
     },
     {
-        "id": 45,
+        "id": 48,
         "title": "The Shawshank Redemption",
         "genre": "Dramă",
         "year": 1994
     },
     {
-        "id": 46,
+        "id": 49,
         "title": "Forrest Gump",
         "genre": "Dramă",
         "year": 1994
     },
     {
-        "id": 47,
+        "id": 50,
         "title": "Fight Club",
         "genre": "Dramă",
         "year": 1999
     },
     {
-        "id": 48,
+        "id": 51,
         "title": "The Godfather",
         "genre": "Dramă",
         "year": 1972
     },
     {
-        "id": 49,
+        "id": 52,
         "title": "The Godfather: Part II",
         "genre": "Dramă",
         "year": 1974
     },
     {
-        "id": 50,
+        "id": 53,
         "title": "Schindler's List",
         "genre": "Dramă",
         "year": 1993
     },
     {
-        "id": 51,
+        "id": 54,
         "title": "Joker",
         "genre": "Dramă",
         "year": 2019
     },
     {
-        "id": 52,
+        "id": 55,
         "title": "The Green Mile",
         "genre": "Dramă",
         "year": 1999
     },
     {
-        "id": 53,
+        "id": 56,
         "title": "12 Angry Men",
         "genre": "Dramă",
         "year": 1957
     },
     {
-        "id": 54,
+        "id": 57,
         "title": "Good Will Hunting",
         "genre": "Dramă",
         "year": 1997
     },
     {
-        "id": 55,
+        "id": 58,
         "title": "Requiem for a Dream",
         "genre": "Dramă",
         "year": 2000
     },
     {
-        "id": 56,
+        "id": 59,
         "title": "American Beauty",
         "genre": "Dramă",
         "year": 1999
     },
     {
-        "id": 57,
+        "id": 60,
         "title": "A Beautiful Mind",
         "genre": "Dramă",
         "year": 2001
     },
     {
-        "id": 58,
+        "id": 61,
         "title": "The Pursuit of Happyness",
         "genre": "Dramă",
         "year": 2006
     },
     {
-        "id": 59,
+        "id": 62,
         "title": "There Will Be Blood",
         "genre": "Dramă",
         "year": 2007
     },
     {
-        "id": 60,
+        "id": 63,
         "title": "No Country for Old Men",
         "genre": "Dramă",
         "year": 2007
     },
     {
-        "id": 61,
+        "id": 64,
         "title": "Gran Torino",
         "genre": "Dramă",
         "year": 2008
     },
     {
-        "id": 62,
+        "id": 65,
         "title": "Dead Poets Society",
         "genre": "Dramă",
         "year": 1989
     },
     {
-        "id": 63,
+        "id": 66,
         "title": "Catch Me If You Can",
         "genre": "Dramă",
         "year": 2002
     },
     {
-        "id": 64,
+        "id": 67,
         "title": "The Truman Show",
         "genre": "Dramă",
         "year": 1998
     },
     {
-        "id": 65,
+        "id": 68,
         "title": "Rocky",
         "genre": "Dramă",
         "year": 1976
     },
     {
-        "id": 66,
+        "id": 69,
         "title": "Braveheart",
         "genre": "Dramă",
         "year": 1995
     },
     {
-        "id": 67,
+        "id": 70,
         "title": "Million Dollar Baby",
         "genre": "Dramă",
         "year": 2004
     },
     {
-        "id": 68,
+        "id": 71,
         "title": "Slumdog Millionaire",
         "genre": "Dramă",
         "year": 2008
     },
     {
-        "id": 69,
+        "id": 72,
+        "title": "Whiplash",
+        "genre": "Dramă",
+        "year": 2014
+    },
+    {
+        "id": 73,
+        "title": "The Departed",
+        "genre": "Dramă",
+        "year": 2006
+    },
+    {
+        "id": 74,
         "title": "Pulp Fiction",
+        "genre": "Crimă",
         "genre": "Crimă",
         "year": 1994
     },
     {
-        "id": 70,
+        "id": 75,
         "title": "Se7en",
         "genre": "Thriller",
         "year": 1995
     },
     {
-        "id": 71,
+        "id": 76,
         "title": "The Silence of the Lambs",
         "genre": "Thriller",
         "year": 1991
     },
     {
-        "id": 72,
+        "id": 77,
         "title": "The Prestige",
         "genre": "Mister",
         "year": 2006
     },
     {
-        "id": 73,
+        "id": 78,
         "title": "Shutter Island",
         "genre": "Mister",
         "year": 2010
     },
     {
-        "id": 74,
+        "id": 79,
         "title": "Gone Girl",
         "genre": "Mister",
         "year": 2014
     },
     {
-        "id": 75,
+        "id": 80,
         "title": "Knives Out",
         "genre": "Mister",
         "year": 2019
     },
     {
-        "id": 76,
+        "id": 81,
         "title": "Parasite",
         "genre": "Thriller",
         "year": 2019
     },
     {
-        "id": 77,
+        "id": 82,
         "title": "Prisoners",
         "genre": "Thriller",
         "year": 2013
     },
     {
-        "id": 78,
+        "id": 83,
         "title": "Zodiac",
         "genre": "Mister",
         "year": 2007
     },
     {
-        "id": 79,
-        "title": "The Departed",
-        "genre": "Crimă",
-        "year": 2006
-    },
-    {
-        "id": 80,
+        "id": 84,
         "title": "Goodfellas",
         "genre": "Crimă",
         "year": 1990
     },
     {
-        "id": 81,
+        "id": 85,
         "title": "The Usual Suspects",
         "genre": "Mister",
         "year": 1995
     },
     {
-        "id": 82,
+        "id": 86,
         "title": "Memento",
         "genre": "Mister",
         "year": 2000
     },
     {
-        "id": 83,
+        "id": 87,
         "title": "Scarface",
         "genre": "Crimă",
         "year": 1983
     },
     {
-        "id": 84,
+        "id": 88,
         "title": "Reservoir Dogs",
         "genre": "Crimă",
         "year": 1992
     },
     {
-        "id": 85,
+        "id": 89,
         "title": "Fargo",
         "genre": "Crimă",
         "year": 1996
     },
     {
-        "id": 86,
+        "id": 90,
         "title": "Nightcrawler",
         "genre": "Thriller",
         "year": 2014
     },
     {
-        "id": 87,
+        "id": 91,
         "title": "Snatch",
         "genre": "Crimă",
         "year": 2000
     },
     {
-        "id": 88,
+        "id": 92,
         "title": "Heat",
         "genre": "Crimă",
         "year": 1995
     },
     {
-        "id": 89,
+        "id": 93,
         "title": "L.A. Confidential",
         "genre": "Mister",
         "year": 1997
     },
     {
-        "id": 90,
+        "id": 94,
         "title": "Sicario",
         "genre": "Thriller",
         "year": 2015
     },
     {
-        "id": 91,
+        "id": 95,
         "title": "The Sixth Sense",
         "genre": "Mister",
         "year": 1999
     },
     {
-        "id": 92,
+        "id": 96,
         "title": "Mystic River",
         "genre": "Mister",
         "year": 2003
     },
     {
-        "id": 93,
+        "id": 97,
+        "title": "Glass Onion",
+        "genre": "Mister",
+        "year": 2022
+    },
+    {
+        "id": 98,
         "title": "The Shining",
         "genre": "Horror",
         "year": 1980
     },
     {
-        "id": 94,
+        "id": 99,
         "title": "Psycho",
         "genre": "Horror",
         "year": 1960
     },
     {
-        "id": 95,
+        "id": 100,
         "title": "The Conjuring",
         "genre": "Horror",
         "year": 2013
     },
     {
-        "id": 96,
+        "id": 101,
         "title": "The Exorcist",
         "genre": "Horror",
         "year": 1973
     },
     {
-        "id": 97,
+        "id": 102,
         "title": "Halloween",
         "genre": "Horror",
         "year": 1978
     },
     {
-        "id": 98,
+        "id": 103,
         "title": "A Nightmare on Elm Street",
         "genre": "Horror",
         "year": 1984
     },
     {
-        "id": 99,
+        "id": 104,
         "title": "Hereditary",
         "genre": "Horror",
         "year": 2018
     },
     {
-        "id": 100,
+        "id": 105,
         "title": "Get Out",
         "genre": "Psihologic",
         "year": 2017
     },
     {
-        "id": 101,
+        "id": 106,
         "title": "Black Swan",
         "genre": "Psihologic",
         "year": 2010
     },
     {
-        "id": 102,
+        "id": 107,
         "title": "Split",
         "genre": "Psihologic",
         "year": 2016
     },
     {
-        "id": 103,
+        "id": 108,
         "title": "Donnie Darko",
         "genre": "Psihologic",
         "year": 2001
     },
     {
-        "id": 104,
+        "id": 109,
         "title": "A Clockwork Orange",
         "genre": "Psihologic",
         "year": 1971
     },
     {
-        "id": 105,
+        "id": 110,
         "title": "The Thing",
         "genre": "Horror",
         "year": 1982
     },
     {
-        "id": 106,
+        "id": 111,
         "title": "It",
         "genre": "Horror",
         "year": 2017
     },
     {
-        "id": 107,
+        "id": 112,
         "title": "Scream",
         "genre": "Horror",
         "year": 1996
     },
     {
-        "id": 108,
+        "id": 113,
         "title": "Saw",
         "genre": "Horror",
         "year": 2004
     },
     {
-        "id": 109,
+        "id": 114,
         "title": "The Ring",
         "genre": "Horror",
         "year": 2002
     },
     {
-        "id": 110,
+        "id": 115,
         "title": "Sinister",
         "genre": "Horror",
         "year": 2012
     },
     {
-        "id": 111,
+        "id": 116,
+        "title": "Midsommar",
+        "genre": "Horror",
+        "year": 2019
+    },
+    {
+        "id": 117,
+        "title": "The Babadook",
+        "genre": "Horror",
+        "year": 2014
+    },
+    {
+        "id": 118,
+        "title": "A Quiet Place",
+        "genre": "Horror",
+        "year": 2018
+    },
+    {
+        "id": 119,
         "title": "The Hangover",
         "genre": "Comedie",
         "year": 2009
     },
     {
-        "id": 112,
+        "id": 120,
         "title": "Superbad",
         "genre": "Comedie",
         "year": 2007
     },
     {
-        "id": 113,
+        "id": 121,
         "title": "Dumb and Dumber",
         "genre": "Comedie",
         "year": 1994
     },
     {
-        "id": 114,
+        "id": 122,
         "title": "Groundhog Day",
         "genre": "Comedie",
         "year": 1993
     },
     {
-        "id": 115,
+        "id": 123,
         "title": "Step Brothers",
         "genre": "Comedie",
         "year": 2008
     },
     {
-        "id": 116,
+        "id": 124,
         "title": "Titanic",
         "genre": "Romantic",
         "year": 1997
     },
     {
-        "id": 117,
+        "id": 125,
         "title": "Pride & Prejudice",
         "genre": "Romantic",
         "year": 2005
     },
     {
-        "id": 118,
+        "id": 126,
         "title": "La La Land",
         "genre": "Romantic",
         "year": 2016
     },
     {
-        "id": 119,
+        "id": 127,
         "title": "The Notebook",
         "genre": "Romantic",
         "year": 2004
     },
     {
-        "id": 120,
+        "id": 128,
         "title": "Casablanca",
         "genre": "Romantic",
         "year": 1942
     },
     {
-        "id": 121,
+        "id": 129,
         "title": "Crazy, Stupid, Love.",
         "genre": "Romantic",
         "year": 2011
     },
     {
-        "id": 122,
+        "id": 130,
         "title": "Silver Linings Playbook",
         "genre": "Romantic",
         "year": 2012
     },
     {
-        "id": 123,
+        "id": 131,
         "title": "500 Days of Summer",
         "genre": "Romantic",
         "year": 2009
     },
     {
-        "id": 124,
+        "id": 132,
         "title": "Amélie",
         "genre": "Romantic",
         "year": 2001
     },
     {
-        "id": 125,
+        "id": 133,
         "title": "Before Sunrise",
         "genre": "Romantic",
         "year": 1995
     },
     {
-        "id": 126,
+        "id": 134,
         "title": "The Grand Budapest Hotel",
         "genre": "Comedie",
         "year": 2014
     },
     {
-        "id": 127,
+        "id": 135,
         "title": "Tropic Thunder",
         "genre": "Comedie",
         "year": 2008
     },
     {
-        "id": 128,
+        "id": 136,
         "title": "Anchorman",
         "genre": "Comedie",
         "year": 2004
     },
     {
-        "id": 129,
+        "id": 137,
         "title": "Borat",
         "genre": "Comedie",
         "year": 2006
     },
     {
-        "id": 130,
+        "id": 138,
         "title": "Shaun of the Dead",
         "genre": "Comedie",
         "year": 2004
     },
     {
-        "id": 131,
+        "id": 139,
         "title": "Hot Fuzz",
         "genre": "Comedie",
         "year": 2007
     },
     {
-        "id": 132,
+        "id": 140,
         "title": "The Lion King",
         "genre": "Animație",
         "year": 1994
     },
     {
-        "id": 133,
+        "id": 141,
         "title": "Spider-Man: Into the Spider-Verse",
         "genre": "Animație",
         "year": 2018
     },
     {
-        "id": 134,
+        "id": 142,
         "title": "Spirited Away",
         "genre": "Animație",
         "year": 2001
     },
     {
-        "id": 135,
+        "id": 143,
         "title": "Toy Story",
         "genre": "Animație",
         "year": 1995
     },
     {
-        "id": 136,
+        "id": 144,
         "title": "WALL-E",
         "genre": "Animație",
         "year": 2008
     },
     {
-        "id": 137,
+        "id": 145,
         "title": "Coco",
         "genre": "Animație",
         "year": 2017
     },
     {
-        "id": 138,
+        "id": 146,
         "title": "Inside Out",
         "genre": "Animație",
         "year": 2015
     },
     {
-        "id": 139,
+        "id": 147,
         "title": "Up",
         "genre": "Animație",
         "year": 2009
     },
     {
-        "id": 140,
+        "id": 148,
         "title": "Finding Nemo",
         "genre": "Animație",
         "year": 2003
     },
     {
-        "id": 141,
+        "id": 149,
         "title": "Shrek",
         "genre": "Animație",
         "year": 2001
     },
     {
-        "id": 142,
+        "id": 150,
         "title": "How to Train Your Dragon",
         "genre": "Animație",
         "year": 2010
     },
     {
-        "id": 143,
+        "id": 151,
         "title": "Ratatouille",
         "genre": "Animație",
         "year": 2007
     },
     {
-        "id": 144,
+        "id": 152,
         "title": "The Incredibles",
         "genre": "Animație",
         "year": 2004
     },
     {
-        "id": 145,
+        "id": 153,
         "title": "Monsters, Inc.",
         "genre": "Animație",
         "year": 2001
     },
     {
-        "id": 146,
+        "id": 154,
         "title": "Princess Mononoke",
         "genre": "Animație",
         "year": 1997
     },
     {
-        "id": 147,
+        "id": 155,
         "title": "My Neighbor Totoro",
         "genre": "Animație",
         "year": 1988
     },
     {
-        "id": 148,
+        "id": 156,
         "title": "The Wolf of Wall Street",
         "genre": "Biografic",
         "year": 2013
     },
     {
-        "id": 149,
+        "id": 157,
         "title": "Oppenheimer",
         "genre": "Biografic",
         "year": 2023
     },
     {
-        "id": 150,
+        "id": 158,
         "title": "The Social Network",
         "genre": "Biografic",
         "year": 2010
     },
     {
-        "id": 151,
+        "id": 159,
         "title": "Bohemian Rhapsody",
         "genre": "Biografic",
         "year": 2018
     },
     {
-        "id": 152,
-        "title": "Axe Hacksaw Ridge",
+        "id": 160,
+        "title": "Hacksaw Ridge",
         "genre": "Istoric",
         "year": 2016
     },
     {
-        "id": 153,
+        "id": 161,
         "title": "1917",
         "genre": "Istoric",
         "year": 2019
     },
     {
-        "id": 154,
+        "id": 162,
         "title": "Dunkirk",
         "genre": "Istoric",
         "year": 2017
     },
     {
-        "id": 155,
+        "id": 163,
         "title": "The Pianist",
         "genre": "Istoric",
         "year": 2002
     },
     {
-        "id": 156,
+        "id": 164,
         "title": "Apollo 13",
         "genre": "Biografic",
         "year": 1995
     },
     {
-        "id": 157,
+        "id": 165,
         "title": "The Imitation Game",
         "genre": "Biografic",
         "year": 2014
     },
     {
-        "id": 158,
+        "id": 166,
         "title": "The Theory of Everything",
         "genre": "Biografic",
         "year": 2014
     },
     {
-        "id": 159,
+        "id": 167,
         "title": "Lincoln",
         "genre": "Istoric",
         "year": 2012
     },
     {
-        "id": 160,
+        "id": 168,
         "title": "The King's Speech",
         "genre": "Istoric",
         "year": 2010
